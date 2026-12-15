@@ -1,2 +1,63 @@
+/* Base page reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
 
-/* Your CSS Code here. */
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  line-height: 1.5;
+  color: #1f2937;
+  padding: 24px;
+}
+
+/* Horizontal Semantic Navbar */
+nav {
+  background-color: #111827;
+  padding: 12px 20px;
+  border-radius: 8px;
+  margin-bottom: 32px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  align-items: center;
+}
+
+nav a {
+  color: #f9fafb;
+  text-decoration: none;
+  font-weight: 500;
+  padding: 6px 10px;
+  border-radius: 6px;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+nav a:hover,
+nav a:focus-visible {
+  background-color: #374151;
+  color: #ffffff;
+}
+
+/* Heading above images */
+h2 {
+  margin-bottom: 16px;
+  font-size: 1.5rem;
+}
+
+/* Clean 3-image gallery layout */
+h2 + img,
+h2 + img ~ img {
+  display: inline-block;
+  vertical-align: top;
+  width: 200px;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-right: 16px;
+  margin-bottom: 16px;
+}
